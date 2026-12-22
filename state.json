@@ -43,15 +43,15 @@
   },
   "ALTNY.IS_rally_candidate": 2,
   "ALTNY.IS": {
-    "last_price": 10.989999771118164,
+    "last_price": 10.960000038146973,
     "last_score": 2,
-    "last_update": "22.12.2026 13:19"
+    "last_update": "22.12.2026 20:07"
   },
   "CIMSA.IS_rally_candidate": 2,
   "CIMSA.IS": {
-    "last_price": 39.91999816894531,
+    "last_price": 39.900001525878906,
     "last_score": 2,
-    "last_update": "22.12.2026 13:21"
+    "last_update": "22.12.2026 20:08"
   },
   "YIGIT.IS_rally_candidate": 2,
   "YIGIT.IS": {
@@ -61,9 +61,9 @@
   },
   "MIATK.IS_rally_candidate": 2,
   "MIATK.IS": {
-    "last_price": 21.719999313354492,
+    "last_price": 21.700000762939453,
     "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:07"
   },
   "PETKM.IS_rally_candidate": 3,
   "PETKM.IS": {
@@ -91,9 +91,9 @@
   },
   "AKSEN.IS_rally_candidate": 2,
   "AKSEN.IS": {
-    "last_price": 63.099998474121094,
+    "last_price": 61.599998474121094,
     "last_score": 3,
-    "last_update": "22.12.2026 13:21"
+    "last_update": "22.12.2026 20:09"
   },
   "ALARK.IS_rally_candidate": 4,
   "ALARK.IS": {
@@ -117,9 +117,9 @@
   "ARDYZ.IS_rally_candidate": 1,
   "ASELS.IS_rally_candidate": 4,
   "ASELS.IS": {
-    "last_price": 360.75,
+    "last_price": 360.25,
     "last_score": 4,
-    "last_update": "22.12.2026 13:19"
+    "last_update": "22.12.2026 20:07"
   },
   "ASTOR.IS_rally_candidate": 1,
   "ASTOR.IS": {
@@ -136,15 +136,15 @@
   },
   "BANVT.IS_rally_candidate": 6,
   "BANVT.IS": {
-    "last_price": 131.6999969482422,
-    "last_score": 3,
-    "last_update": "22.12.2026 13:20"
+    "last_price": 130.0,
+    "last_score": 4,
+    "last_update": "22.12.2026 20:08"
   },
   "BASGZ.IS_rally_candidate": 1,
   "BASGZ.IS": {
-    "last_price": 31.059999465942383,
+    "last_price": 30.739999771118164,
     "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "BAYRK.IS_rally_candidate": 0,
   "BAYRK.IS": {
@@ -154,9 +154,9 @@
   },
   "BERA.IS_rally_candidate": 1,
   "BERA.IS": {
-    "last_price": 9.170000076293945,
+    "last_price": 9.130000114440918,
     "last_score": 3,
-    "last_update": "22.12.2026 13:19"
+    "last_update": "22.12.2026 20:07"
   },
   "BIMAS.IS_rally_candidate": 4,
   "BINHO.IS_rally_candidate": 1,
@@ -167,9 +167,9 @@
   },
   "BIOEN.IS_rally_candidate": 0,
   "BIOEN.IS": {
-    "last_price": 9.739999771118164,
-    "last_score": 3,
-    "last_update": "22.12.2026 13:21"
+    "last_price": 10.170000076293945,
+    "last_score": 2,
+    "last_update": "22.12.2026 20:09"
   },
   "BLCYT.IS_rally_candidate": 2,
   "BLCYT.IS": {
@@ -189,11 +189,11 @@
     "last_score": 2,
     "last_update": "10.09.2026 10:06"
   },
-  "BORSK.IS_rally_candidate": 1,
+  "BORSK.IS_rally_candidate": 2,
   "BORSK.IS": {
-    "last_price": 4.349999904632568,
+    "last_price": 4.409999847412109,
     "last_score": 4,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "BRISA.IS_rally_candidate": 1,
   "BRISA.IS": {
@@ -203,11 +203,11 @@
   },
   "BRLSM.IS_rally_candidate": 3,
   "BSOKE.IS_rally_candidate": 0,
-  "BTCIM.IS_rally_candidate": 0,
+  "BTCIM.IS_rally_candidate": 1,
   "BTCIM.IS": {
-    "last_price": 1.4900000095367432,
+    "last_price": 1.4800000190734863,
     "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "BUCIM.IS_rally_candidate": 0,
   "BUCIM.IS": {
@@ -221,11 +221,11 @@
     "last_score": 4,
     "last_update": "21.12.2026 21:59"
   },
-  "CCOLA.IS_rally_candidate": 1,
+  "CCOLA.IS_rally_candidate": 2,
   "CCOLA.IS": {
-    "last_price": 76.05000305175781,
-    "last_score": 3,
-    "last_update": "22.12.2026 13:20"
+    "last_price": 75.80000305175781,
+    "last_score": 4,
+    "last_update": "22.12.2026 20:08"
   },
   "CEMAS.IS_rally_candidate": 3,
   "CEMAS.IS": {
@@ -247,9 +247,9 @@
   },
   "CWENE.IS_rally_candidate": 0,
   "CWENE.IS": {
-    "last_price": 14.229999542236328,
+    "last_price": 14.220000267028809,
     "last_score": 1,
-    "last_update": "22.12.2026 13:21"
+    "last_update": "22.12.2026 20:09"
   },
   "DARDL.IS_rally_candidate": 0,
   "DARDL.IS": {
@@ -314,9 +314,9 @@
   },
   "ENJSA.IS_rally_candidate": 1,
   "ENJSA.IS": {
-    "last_price": 105.69999694824219,
-    "last_score": 3,
-    "last_update": "22.12.2026 13:21"
+    "last_price": 104.80000305175781,
+    "last_score": 2,
+    "last_update": "22.12.2026 20:09"
   },
   "EREGL.IS_rally_candidate": 1,
   "EREGL.IS": {
@@ -324,7 +324,7 @@
     "last_score": 3,
     "last_update": "10.09.2026 10:07"
   },
-  "ESEN.IS_rally_candidate": 0,
+  "ESEN.IS_rally_candidate": 1,
   "ESEN.IS": {
     "last_price": 1.7000000476837158,
     "last_score": 3,
@@ -374,9 +374,9 @@
   },
   "IZENR.IS_rally_candidate": 0,
   "IZENR.IS": {
-    "last_price": 3.2200000286102295,
+    "last_price": 3.190000057220459,
     "last_score": 0,
-    "last_update": "22.12.2026 13:21"
+    "last_update": "22.12.2026 20:09"
   },
   "JANTS.IS_rally_candidate": 5,
   "JANTS.IS": {
@@ -466,11 +466,11 @@
   },
   "NETAS.IS_rally_candidate": 1,
   "NETAS.IS": {
-    "last_price": 45.36000061035156,
-    "last_score": 2,
-    "last_update": "22.12.2026 13:19"
+    "last_price": 45.20000076293945,
+    "last_score": 3,
+    "last_update": "22.12.2026 20:07"
   },
-  "ODAS.IS_rally_candidate": 1,
+  "ODAS.IS_rally_candidate": 2,
   "ODAS.IS": {
     "last_price": 3.4100000858306885,
     "last_score": 5,
@@ -484,9 +484,9 @@
   },
   "OYAKC.IS_rally_candidate": 1,
   "OYAKC.IS": {
-    "last_price": 16.979999542236328,
+    "last_price": 17.0,
     "last_score": 2,
-    "last_update": "22.12.2026 13:21"
+    "last_update": "22.12.2026 20:08"
   },
   "PARSN.IS_rally_candidate": 2,
   "PARSN.IS": {
@@ -496,9 +496,9 @@
   },
   "PENTA.IS_rally_candidate": 0,
   "PENTA.IS": {
-    "last_price": 7.880000114440918,
+    "last_price": 7.849999904632568,
     "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "QUAGR.IS_rally_candidate": 0,
   "REEDR.IS_rally_candidate": 0,
@@ -553,9 +553,9 @@
   },
   "TMSN.IS_rally_candidate": 1,
   "TMSN.IS": {
-    "last_price": 42.959999084472656,
+    "last_price": 42.400001525878906,
     "last_score": 2,
-    "last_update": "22.12.2026 13:19"
+    "last_update": "22.12.2026 20:07"
   },
   "TRCAS.IS_rally_candidate": 4,
   "TRCAS.IS": {
@@ -565,9 +565,9 @@
   },
   "TRGYO.IS_rally_candidate": 1,
   "TRGYO.IS": {
-    "last_price": 81.0,
+    "last_price": 80.5,
     "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "TTRAK.IS_rally_candidate": 2,
   "TTRAK.IS": {
@@ -577,9 +577,9 @@
   },
   "TUKAS.IS_rally_candidate": 0,
   "TUKAS.IS": {
-    "last_price": 1.75,
-    "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_price": 1.7599999904632568,
+    "last_score": 1,
+    "last_update": "22.12.2026 20:08"
   },
   "TUPRS.IS_rally_candidate": 4,
   "VESBE.IS_rally_candidate": 3,
@@ -619,14 +619,14 @@
     "opened": "10.09.2026 09:09"
   },
   "ARDYZ.IS": {
-    "last_price": 45.2599983215332,
+    "last_price": 45.099998474121094,
     "last_score": 2,
-    "last_update": "22.12.2026 13:19"
+    "last_update": "22.12.2026 20:07"
   },
   "BSOKE.IS": {
-    "last_price": 4.400000095367432,
+    "last_price": 4.5,
     "last_score": 1,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "ULKER.IS_rally_candidate": 1,
   "ULKER.IS": {
@@ -642,9 +642,9 @@
   },
   "GOKNR.IS_rally_candidate": 1,
   "GOKNR.IS": {
-    "last_price": 10.75,
+    "last_price": 10.739999771118164,
     "last_score": 2,
-    "last_update": "22.12.2026 13:19"
+    "last_update": "22.12.2026 20:07"
   },
   "TTKOM.IS_rally_candidate": 1,
   "TTKOM.IS": {
@@ -653,35 +653,35 @@
     "last_update": "21.12.2026 21:58"
   },
   "KRPLS.IS_rally_candidate": 3,
-  "BALSU.IS_rally_candidate": 5,
+  "BALSU.IS_rally_candidate": 6,
   "BALSU.IS": {
-    "last_price": 7.489999771118164,
+    "last_price": 7.599999904632568,
     "last_score": 4,
-    "last_update": "22.12.2026 13:19"
+    "last_update": "22.12.2026 20:07"
   },
   "LILAK.IS_rally_candidate": 1,
   "LILAK.IS": {
-    "last_price": 17.350000381469727,
+    "last_price": 17.3700008392334,
     "last_score": 2,
-    "last_update": "22.12.2026 13:19"
+    "last_update": "22.12.2026 20:07"
   },
   "ZERGY.IS_rally_candidate": 1,
   "ZERGY.IS": {
-    "last_price": 2.880000114440918,
+    "last_price": 2.8499999046325684,
     "last_score": 3,
-    "last_update": "22.12.2026 13:19"
+    "last_update": "22.12.2026 20:07"
   },
-  "MERCN.IS_rally_candidate": 4,
+  "MERCN.IS_rally_candidate": 2,
   "MERCN.IS": {
-    "last_price": 2.9600000381469727,
+    "last_price": 2.759999990463257,
     "last_score": 4,
-    "last_update": "22.12.2026 13:19"
+    "last_update": "22.12.2026 20:07"
   },
-  "ENDAE.IS_rally_candidate": 0,
+  "ENDAE.IS_rally_candidate": 1,
   "ENDAE.IS": {
-    "last_price": 5.380000114440918,
-    "last_score": 2,
-    "last_update": "22.12.2026 13:19"
+    "last_price": 5.340000152587891,
+    "last_score": 4,
+    "last_update": "22.12.2026 20:07"
   },
   "KRPLS.IS_confirmed_20 Gunluk Zirve": true,
   "ARENA.IS_rally_candidate": 1,
@@ -690,18 +690,18 @@
     "last_score": 3,
     "last_update": "21.12.2026 21:58"
   },
-  "ATATP.IS_rally_candidate": 1,
+  "ATATP.IS_rally_candidate": 2,
   "AZTEK.IS_rally_candidate": 2,
   "AZTEK.IS": {
     "last_price": 2.0999999046325684,
     "last_score": 2,
-    "last_update": "22.12.2026 13:19"
+    "last_update": "22.12.2026 20:07"
   },
-  "BINBN.IS_rally_candidate": 0,
+  "BINBN.IS_rally_candidate": 1,
   "BINBN.IS": {
-    "last_price": 27.459999084472656,
-    "last_score": 2,
-    "last_update": "22.12.2026 13:19"
+    "last_price": 28.079999923706055,
+    "last_score": 3,
+    "last_update": "22.12.2026 20:07"
   },
   "DGATE.IS_rally_candidate": 1,
   "DGATE.IS": {
@@ -709,7 +709,7 @@
     "last_score": 4,
     "last_update": "21.12.2026 21:58"
   },
-  "DESPC.IS_rally_candidate": 0,
+  "DESPC.IS_rally_candidate": 2,
   "DESPC.IS": {
     "last_price": 18.719999313354492,
     "last_score": 4,
@@ -717,15 +717,15 @@
   },
   "DOFRB.IS_rally_candidate": 1,
   "DOFRB.IS": {
-    "last_price": 47.65999984741211,
+    "last_price": 48.20000076293945,
     "last_score": 2,
-    "last_update": "22.12.2026 13:19"
+    "last_update": "22.12.2026 20:07"
   },
   "EDATA.IS_rally_candidate": 1,
   "EDATA.IS": {
-    "last_price": 3.1500000953674316,
+    "last_price": 3.140000104904175,
     "last_score": 2,
-    "last_update": "22.12.2026 13:19"
+    "last_update": "22.12.2026 20:07"
   },
   "ESCOM.IS_rally_candidate": 1,
   "ESCOM.IS": {
@@ -735,15 +735,15 @@
   },
   "FONET.IS_rally_candidate": 0,
   "FONET.IS": {
-    "last_price": 3.4000000953674316,
-    "last_score": 5,
-    "last_update": "21.12.2026 21:58"
+    "last_price": 3.369999885559082,
+    "last_score": 3,
+    "last_update": "22.12.2026 20:07"
   },
   "FORTE.IS_rally_candidate": 1,
   "FORTE.IS": {
-    "last_price": 77.69999694824219,
+    "last_price": 77.94999694824219,
     "last_score": 1,
-    "last_update": "22.12.2026 13:19"
+    "last_update": "22.12.2026 20:07"
   },
   "HTTBT.IS_rally_candidate": 0,
   "HTTBT.IS": {
@@ -757,13 +757,13 @@
     "last_score": 4,
     "last_update": "21.12.2026 13:59"
   },
-  "MOBTL.IS_rally_candidate": 0,
+  "MOBTL.IS_rally_candidate": 1,
   "MOBTL.IS": {
-    "last_price": 8.869999885559082,
-    "last_score": 1,
-    "last_update": "22.12.2026 13:20"
+    "last_price": 8.930000305175781,
+    "last_score": 2,
+    "last_update": "22.12.2026 20:07"
   },
-  "OBASE.IS_rally_candidate": 1,
+  "OBASE.IS_rally_candidate": 0,
   "OBASE.IS": {
     "last_price": 16.040000915527344,
     "last_score": 4,
@@ -772,9 +772,9 @@
   "ODINE.IS_rally_candidate": 3,
   "ONRYT.IS_rally_candidate": 1,
   "ONRYT.IS": {
-    "last_price": 7.070000171661377,
-    "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_price": 7.010000228881836,
+    "last_score": 3,
+    "last_update": "22.12.2026 20:08"
   },
   "PAPIL.IS_rally_candidate": 1,
   "PAPIL.IS": {
@@ -784,9 +784,9 @@
   },
   "PATEK.IS_rally_candidate": 1,
   "PATEK.IS": {
-    "last_price": 7.489999771118164,
+    "last_price": 7.460000038146973,
     "last_score": 1,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "PKART.IS_rally_candidate": 1,
   "PKART.IS": {
@@ -796,15 +796,15 @@
   },
   "SDTTR.IS_rally_candidate": 1,
   "SDTTR.IS": {
-    "last_price": 9.430000305175781,
+    "last_price": 9.449999809265137,
     "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "SMART.IS_rally_candidate": 1,
   "SMART.IS": {
-    "last_price": 18.010000228881836,
+    "last_price": 18.100000381469727,
     "last_score": 1,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "VBTYZ.IS_rally_candidate": 1,
   "VBTYZ.IS": {
@@ -814,15 +814,15 @@
   },
   "ADGYO.IS_rally_candidate": 0,
   "ADGYO.IS": {
-    "last_price": 41.18000030517578,
+    "last_price": 41.0,
     "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "AHSGY.IS_rally_candidate": 0,
   "AHSGY.IS": {
-    "last_price": 6.25,
+    "last_price": 6.289999961853027,
     "last_score": 1,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "AKFGY.IS_confirmed_50 Gunluk Zirve": true,
   "AKFGY.IS_rally_candidate": 0,
@@ -839,9 +839,9 @@
   },
   "AKMGY.IS_rally_candidate": 1,
   "AKMGY.IS": {
-    "last_price": 171.6999969482422,
-    "last_score": 4,
-    "last_update": "22.12.2026 13:20"
+    "last_price": 171.60000610351562,
+    "last_score": 5,
+    "last_update": "22.12.2026 20:08"
   },
   "ALGYO.IS_rally_candidate": 0,
   "ALGYO.IS": {
@@ -859,13 +859,13 @@
   "ATAGY.IS": {
     "last_price": 6.420000076293945,
     "last_score": 4,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "AGYO.IS_rally_candidate": 1,
   "AGYO.IS": {
-    "last_price": 5.579999923706055,
-    "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_price": 5.5,
+    "last_score": 3,
+    "last_update": "22.12.2026 20:08"
   },
   "AVGYO.IS_rally_candidate": 0,
   "AVGYO.IS": {
@@ -875,9 +875,9 @@
   },
   "AVPGY.IS_rally_candidate": 0,
   "AVPGY.IS": {
-    "last_price": 46.20000076293945,
+    "last_price": 46.439998626708984,
     "last_score": 1,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "BEGYO.IS_rally_candidate": 2,
   "BEGYO.IS": {
@@ -885,30 +885,30 @@
     "last_score": 5,
     "last_update": "21.12.2026 21:58"
   },
-  "DZGYO.IS_rally_candidate": 1,
+  "DZGYO.IS_rally_candidate": 3,
   "DZGYO.IS": {
-    "last_price": 6.949999809265137,
+    "last_price": 7.269999980926514,
     "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "DGGYO.IS_rally_candidate": 1,
   "EGEGY.IS_rally_candidate": 3,
   "EGEGY.IS": {
-    "last_price": 19.399999618530273,
+    "last_price": 19.799999237060547,
     "last_score": 1,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "EYGYO.IS_rally_candidate": 2,
   "EYGYO.IS": {
     "last_price": 1.7400000095367432,
-    "last_score": 3,
-    "last_update": "22.12.2026 13:20"
+    "last_score": 4,
+    "last_update": "22.12.2026 20:08"
   },
-  "FZLGY.IS_rally_candidate": 0,
+  "FZLGY.IS_rally_candidate": 1,
   "FZLGY.IS": {
-    "last_price": 5.519999980926514,
-    "last_score": 0,
-    "last_update": "22.12.2026 13:20"
+    "last_price": 5.260000228881836,
+    "last_score": 1,
+    "last_update": "22.12.2026 20:08"
   },
   "HLGYO.IS_rally_candidate": 0,
   "HLGYO.IS": {
@@ -919,9 +919,9 @@
   "IDGYO.IS_rally_candidate": 0,
   "ISGYO.IS_rally_candidate": 1,
   "ISGYO.IS": {
-    "last_price": 16.09000015258789,
+    "last_price": 15.710000038146973,
     "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "KZBGY.IS_rally_candidate": 1,
   "KZBGY.IS": {
@@ -929,21 +929,21 @@
     "last_score": 3,
     "last_update": "21.12.2026 21:58"
   },
-  "KLGYO.IS_rally_candidate": 0,
+  "KLGYO.IS_rally_candidate": 2,
   "KLGYO.IS": {
     "last_price": 3.190000057220459,
     "last_score": 3,
     "last_update": "17.12.2026 12:14"
   },
   "KGYO.IS_rally_candidate": 0,
-  "KRGYO.IS_rally_candidate": 4,
+  "KRGYO.IS_rally_candidate": 5,
   "KZGYO.IS_confirmed_100 Gunluk Zirve": true,
   "KZGYO.IS_rally_candidate": 2,
   "LXGYO.IS_rally_candidate": 7,
   "LXGYO.IS": {
-    "last_price": 5.420000076293945,
+    "last_price": 5.480000019073486,
     "last_score": 3,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "MRGYO.IS_confirmed_20 Gunluk Zirve": true,
   "MRGYO.IS_rally_candidate": 0,
@@ -952,23 +952,23 @@
     "last_score": 3,
     "last_update": "21.12.2026 21:58"
   },
-  "MHRGY.IS_rally_candidate": 2,
+  "MHRGY.IS_rally_candidate": 5,
   "MHRGY.IS": {
-    "last_price": 2.1700000762939453,
-    "last_score": 1,
-    "last_update": "22.12.2026 13:20"
+    "last_price": 2.299999952316284,
+    "last_score": 3,
+    "last_update": "22.12.2026 20:08"
   },
   "MSGYO.IS_rally_candidate": 1,
   "MSGYO.IS": {
-    "last_price": 4.059999942779541,
+    "last_price": 4.070000171661377,
     "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "NUGYO.IS_rally_candidate": 1,
   "NUGYO.IS": {
-    "last_price": 5.300000190734863,
-    "last_score": 4,
-    "last_update": "22.12.2026 13:20"
+    "last_price": 5.429999828338623,
+    "last_score": 3,
+    "last_update": "22.12.2026 20:08"
   },
   "OZKGY.IS_rally_candidate": 0,
   "OZKGY.IS": {
@@ -979,33 +979,33 @@
   "OZGYO.IS_rally_candidate": 0,
   "OZGYO.IS": {
     "last_price": 1.2999999523162842,
-    "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_score": 3,
+    "last_update": "22.12.2026 20:08"
   },
   "PAGYO.IS_rally_candidate": 0,
   "PAGYO.IS": {
-    "last_price": 95.55000305175781,
+    "last_price": 95.25,
     "last_score": 3,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "PSGYO.IS_rally_candidate": 0,
   "PSGYO.IS": {
-    "last_price": 1.059999942779541,
+    "last_price": 1.0700000524520874,
     "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "PEKGY.IS_rally_candidate": 1,
   "PEKGY.IS": {
-    "last_price": 0.7599999904632568,
+    "last_price": 0.7400000095367432,
     "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "RYGYO.IS_rally_candidate": 1,
-  "SVGYO.IS_rally_candidate": 0,
+  "SVGYO.IS_rally_candidate": 1,
   "SVGYO.IS": {
-    "last_price": 2.4200000762939453,
+    "last_price": 2.380000114440918,
     "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "SRVGY.IS_rally_candidate": 2,
   "SRVGY.IS": {
@@ -1027,21 +1027,21 @@
   },
   "SEGYO.IS_rally_candidate": 1,
   "SEGYO.IS": {
-    "last_price": 2.0799999237060547,
+    "last_price": 2.1600000858306885,
     "last_score": 3,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "TDGYO.IS_rally_candidate": 5,
   "TDGYO.IS": {
-    "last_price": 5.190000057220459,
+    "last_price": 5.289999961853027,
     "last_score": 3,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "TSGYO.IS_rally_candidate": 1,
   "TSGYO.IS": {
-    "last_price": 3.880000114440918,
+    "last_price": 3.9600000381469727,
     "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "VKGYO.IS_rally_candidate": 0,
   "VKGYO.IS": {
@@ -1055,7 +1055,7 @@
     "last_score": 4,
     "last_update": "21.12.2026 13:59"
   },
-  "YGGYO.IS_rally_candidate": 1,
+  "YGGYO.IS_rally_candidate": 2,
   "YGGYO.IS": {
     "last_price": 172.10000610351562,
     "last_score": 3,
@@ -1063,15 +1063,15 @@
   },
   "ZGYO.IS_rally_candidate": 0,
   "ZGYO.IS": {
-    "last_price": 10.859999656677246,
+    "last_price": 10.829999923706055,
     "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
-  "ZRGYO.IS_rally_candidate": 2,
+  "ZRGYO.IS_rally_candidate": 3,
   "ZRGYO.IS": {
-    "last_price": 15.710000038146973,
+    "last_price": 15.619999885559082,
     "last_score": 5,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "AVOD.IS_rally_candidate": 1,
   "AVOD.IS": {
@@ -1081,16 +1081,16 @@
   },
   "AKHAN.IS_rally_candidate": 0,
   "AKHAN.IS": {
-    "last_price": 25.15999984741211,
+    "last_price": 25.139999389648438,
     "last_score": 0,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "ALKLC.IS_rally_candidate": 1,
   "ARMGD.IS_rally_candidate": 1,
   "ARMGD.IS": {
-    "last_price": 41.7400016784668,
+    "last_price": 41.36000061035156,
     "last_score": 3,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "ATAKP.IS_rally_candidate": 1,
   "BESLR.IS_rally_candidate": 0,
@@ -1101,15 +1101,15 @@
   },
   "CEMZY.IS_rally_candidate": 0,
   "CEMZY.IS": {
-    "last_price": 6.619999885559082,
+    "last_price": 6.300000190734863,
     "last_score": 0,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
-  "DMRGD.IS_rally_candidate": 8,
+  "DMRGD.IS_rally_candidate": 7,
   "DMRGD.IS": {
-    "last_price": 8.029999732971191,
+    "last_price": 8.180000305175781,
     "last_score": 3,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "DURKN.IS_rally_candidate": 2,
   "DURKN.IS": {
@@ -1117,21 +1117,21 @@
     "last_score": 3,
     "last_update": "22.12.2026 13:20"
   },
-  "EFOR.IS_rally_candidate": 2,
+  "EFOR.IS_rally_candidate": 3,
   "EFOR.IS": {
-    "last_price": 13.710000038146973,
-    "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_price": 14.039999961853027,
+    "last_score": 4,
+    "last_update": "22.12.2026 20:08"
   },
   "EKSUN.IS_rally_candidate": 0,
   "EKSUN.IS": {
-    "last_price": 3.4200000762939453,
+    "last_price": 3.4600000381469727,
     "last_score": 1,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "ELITE.IS_rally_candidate": 1,
   "ERSU.IS_rally_candidate": 0,
-  "FADE.IS_rally_candidate": 0,
+  "FADE.IS_rally_candidate": 1,
   "FADE.IS": {
     "last_price": 7.900000095367432,
     "last_score": 4,
@@ -1139,9 +1139,9 @@
   },
   "FRIGO.IS_rally_candidate": 1,
   "FRIGO.IS": {
-    "last_price": 1.9600000381469727,
+    "last_price": 1.9900000095367432,
     "last_score": 3,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "GUNDG.IS_rally_candidate": 0,
   "GUNDG.IS": {
@@ -1157,9 +1157,9 @@
   },
   "KRSTL.IS_rally_candidate": 1,
   "KRSTL.IS": {
-    "last_price": 5.309999942779541,
-    "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_price": 5.230000019073486,
+    "last_score": 3,
+    "last_update": "22.12.2026 20:08"
   },
   "KTSKR.IS_rally_candidate": 1,
   "KTSKR.IS": {
@@ -1169,11 +1169,11 @@
   },
   "MERKO.IS_rally_candidate": 3,
   "MERKO.IS": {
-    "last_price": 1.059999942779541,
-    "last_score": 3,
-    "last_update": "22.12.2026 13:20"
+    "last_price": 1.100000023841858,
+    "last_score": 4,
+    "last_update": "22.12.2026 20:08"
   },
-  "MEYSU.IS_rally_candidate": 0,
+  "MEYSU.IS_rally_candidate": 1,
   "MEYSU.IS": {
     "last_price": 6.559999942779541,
     "last_score": 4,
@@ -1183,13 +1183,13 @@
   "OBAMS.IS": {
     "last_price": 2.9600000381469727,
     "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "OFSYM.IS_rally_candidate": 1,
   "OFSYM.IS": {
-    "last_price": 36.560001373291016,
-    "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_price": 36.400001525878906,
+    "last_score": 3,
+    "last_update": "22.12.2026 20:08"
   },
   "ORCAY.IS_rally_candidate": 0,
   "ORCAY.IS": {
@@ -1198,17 +1198,17 @@
     "last_update": "16.12.2026 01:49"
   },
   "OYLUM.IS_rally_candidate": 0,
-  "PENGD.IS_rally_candidate": 2,
+  "PENGD.IS_rally_candidate": 1,
   "PENGD.IS": {
-    "last_price": 5.46999979019165,
-    "last_score": 3,
-    "last_update": "22.12.2026 13:20"
+    "last_price": 5.380000114440918,
+    "last_score": 2,
+    "last_update": "22.12.2026 20:08"
   },
   "PETUN.IS_rally_candidate": 1,
   "PETUN.IS": {
-    "last_price": 8.020000457763672,
+    "last_price": 8.0600004196167,
     "last_score": 3,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "PINSU.IS_rally_candidate": 1,
   "PINSU.IS": {
@@ -1222,11 +1222,11 @@
     "last_score": 3,
     "last_update": "21.12.2026 21:59"
   },
-  "SEGMN.IS_rally_candidate": 0,
+  "SEGMN.IS_rally_candidate": 1,
   "SEGMN.IS": {
-    "last_price": 13.75,
-    "last_score": 1,
-    "last_update": "22.12.2026 13:20"
+    "last_price": 14.100000381469727,
+    "last_score": 2,
+    "last_update": "22.12.2026 20:08"
   },
   "SELVA.IS_rally_candidate": 1,
   "SELVA.IS": {
@@ -1236,15 +1236,15 @@
   },
   "SOKE.IS_rally_candidate": 1,
   "SOKE.IS": {
-    "last_price": 6.21999979019165,
+    "last_price": 6.199999809265137,
     "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
-  "TATGD.IS_rally_candidate": 1,
+  "TATGD.IS_rally_candidate": 2,
   "TATGD.IS": {
-    "last_price": 14.279999732971191,
+    "last_price": 14.40999984741211,
     "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "TBORG.IS_rally_candidate": 0,
   "TBORG.IS": {
@@ -1254,41 +1254,41 @@
   },
   "ULUUN.IS_rally_candidate": 1,
   "ULUUN.IS": {
-    "last_price": 5.170000076293945,
+    "last_price": 5.179999828338623,
     "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
-  "VANGD.IS_rally_candidate": 1,
+  "VANGD.IS_rally_candidate": 3,
   "VANGD.IS": {
-    "last_price": 41.47999954223633,
-    "last_score": 4,
-    "last_update": "16.12.2026 01:49"
+    "last_price": 39.97999954223633,
+    "last_score": 6,
+    "last_update": "22.12.2026 20:08"
   },
   "YYLGD.IS_rally_candidate": 1,
   "YYLGD.IS": {
-    "last_price": 5.800000190734863,
+    "last_price": 5.619999885559082,
     "last_score": 3,
-    "last_update": "21.12.2026 21:59"
+    "last_update": "22.12.2026 20:08"
   },
   "AFYON.IS_rally_candidate": 1,
   "AFYON.IS": {
-    "last_price": 9.800000190734863,
+    "last_price": 9.770000457763672,
     "last_score": 3,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "AKCNS.IS_rally_candidate": 0,
   "BIENY.IS_rally_candidate": 0,
   "BIENY.IS": {
-    "last_price": 12.3100004196167,
+    "last_price": 12.199999809265137,
     "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "BOBET.IS_rally_candidate": 0,
   "CGCAM.IS_rally_candidate": 0,
   "CGCAM.IS": {
-    "last_price": 16.75,
+    "last_price": 16.670000076293945,
     "last_score": 1,
-    "last_update": "22.12.2026 13:21"
+    "last_update": "22.12.2026 20:08"
   },
   "CMBTN.IS_rally_candidate": 1,
   "CMBTN.IS": {
@@ -1298,9 +1298,9 @@
   },
   "DOGUB.IS_rally_candidate": 0,
   "DOGUB.IS": {
-    "last_price": 27.6200008392334,
+    "last_price": 26.8799991607666,
     "last_score": 1,
-    "last_update": "22.12.2026 13:21"
+    "last_update": "22.12.2026 20:08"
   },
   "EGSER.IS_rally_candidate": 1,
   "EGSER.IS": {
@@ -1316,15 +1316,15 @@
   },
   "KLKIM.IS_rally_candidate": 1,
   "KLKIM.IS": {
-    "last_price": 17.739999771118164,
-    "last_score": 2,
-    "last_update": "22.12.2026 13:21"
+    "last_price": 17.43000030517578,
+    "last_score": 3,
+    "last_update": "22.12.2026 20:08"
   },
   "KLSER.IS_rally_candidate": 1,
   "KLSER.IS": {
-    "last_price": 14.329999923706055,
+    "last_price": 14.40999984741211,
     "last_score": 2,
-    "last_update": "22.12.2026 13:21"
+    "last_update": "22.12.2026 20:08"
   },
   "KUTPO.IS_rally_candidate": 1,
   "KUTPO.IS": {
@@ -1346,9 +1346,9 @@
   },
   "NUHCM.IS_rally_candidate": 1,
   "NUHCM.IS": {
-    "last_price": 164.1999969482422,
+    "last_price": 163.5,
     "last_score": 2,
-    "last_update": "22.12.2026 13:21"
+    "last_update": "22.12.2026 20:08"
   },
   "SERNT.IS_rally_candidate": 0,
   "SERNT.IS": {
@@ -1356,11 +1356,11 @@
     "last_score": 2,
     "last_update": "18.12.2026 11:53"
   },
-  "MARBL.IS_rally_candidate": 0,
+  "MARBL.IS_rally_candidate": 3,
   "MARBL.IS": {
-    "last_price": 7.190000057220459,
-    "last_score": 3,
-    "last_update": "22.12.2026 13:21"
+    "last_price": 7.230000019073486,
+    "last_score": 5,
+    "last_update": "22.12.2026 20:08"
   },
   "USAK.IS_rally_candidate": 1,
   "USAK.IS": {
@@ -1378,7 +1378,7 @@
   "AVTUR.IS": {
     "last_price": 7.300000190734863,
     "last_score": 2,
-    "last_update": "22.12.2026 13:21"
+    "last_update": "22.12.2026 20:09"
   },
   "BYDNR.IS_rally_candidate": 1,
   "BYDNR.IS": {
@@ -1400,15 +1400,15 @@
   },
   "ETILR.IS_rally_candidate": 3,
   "ETILR.IS": {
-    "last_price": 5.869999885559082,
-    "last_score": 3,
-    "last_update": "22.12.2026 13:21"
+    "last_price": 6.039999961853027,
+    "last_score": 4,
+    "last_update": "22.12.2026 20:09"
   },
   "MAALT.IS_rally_candidate": 0,
   "MAALT.IS": {
-    "last_price": 671.5,
+    "last_price": 664.5,
     "last_score": 2,
-    "last_update": "22.12.2026 13:21"
+    "last_update": "22.12.2026 20:09"
   },
   "MARTI.IS_rally_candidate": 1,
   "MARTI.IS": {
@@ -1424,11 +1424,11 @@
   },
   "PKENT.IS_rally_candidate": 0,
   "PKENT.IS": {
-    "last_price": 105.4000015258789,
+    "last_price": 106.5999984741211,
     "last_score": 2,
-    "last_update": "22.12.2026 13:21"
+    "last_update": "22.12.2026 20:09"
   },
-  "TABGD.IS_rally_candidate": 0,
+  "TABGD.IS_rally_candidate": 2,
   "TABGD.IS": {
     "last_price": 166.0,
     "last_score": 4,
@@ -1448,15 +1448,15 @@
   },
   "AHGAZ.IS_rally_candidate": 5,
   "AHGAZ.IS": {
-    "last_price": 47.779998779296875,
+    "last_price": 48.0,
     "last_score": 3,
-    "last_update": "22.12.2026 13:21"
+    "last_update": "22.12.2026 20:09"
   },
   "AKENR.IS_rally_candidate": 0,
   "AKENR.IS": {
-    "last_price": 6.789999961853027,
+    "last_price": 6.840000152587891,
     "last_score": 1,
-    "last_update": "22.12.2026 13:21"
+    "last_update": "22.12.2026 20:09"
   },
   "AKFYE.IS_confirmed_20 Gunluk Zirve": true,
   "AKFYE.IS_rally_candidate": 1,
@@ -1473,9 +1473,9 @@
   },
   "ARFYE.IS_rally_candidate": 0,
   "ARFYE.IS": {
-    "last_price": 11.6899995803833,
+    "last_price": 11.899999618530273,
     "last_score": 0,
-    "last_update": "22.12.2026 13:21"
+    "last_update": "22.12.2026 20:09"
   },
   "AYDEM.IS_rally_candidate": 1,
   "AYDEM.IS": {
@@ -1489,11 +1489,11 @@
     "last_score": 4,
     "last_update": "21.12.2026 14:00"
   },
-  "BIGEN.IS_rally_candidate": 2,
+  "BIGEN.IS_rally_candidate": 1,
   "BIGEN.IS": {
-    "last_price": 31.520000457763672,
-    "last_score": 3,
-    "last_update": "22.12.2026 13:21"
+    "last_price": 29.559999465942383,
+    "last_score": 2,
+    "last_update": "22.12.2026 20:09"
   },
   "CONSE.IS_rally_candidate": 1,
   "CONSE.IS": {
@@ -1503,9 +1503,9 @@
   },
   "CATES.IS_rally_candidate": 0,
   "CATES.IS": {
-    "last_price": 22.100000381469727,
+    "last_price": 22.020000457763672,
     "last_score": 1,
-    "last_update": "22.12.2026 13:21"
+    "last_update": "22.12.2026 20:09"
   },
   "ARASE.IS_rally_candidate": 1,
   "ECOGR.IS_confirmed_20 Gunluk Zirve": true,
@@ -1516,17 +1516,17 @@
     "last_update": "21.12.2026 21:59"
   },
   "ENERY.IS_rally_candidate": 5,
-  "KLYPV.IS_rally_candidate": 0,
+  "KLYPV.IS_rally_candidate": 1,
   "KLYPV.IS": {
-    "last_price": 44.58000183105469,
+    "last_price": 45.20000076293945,
     "last_score": 3,
-    "last_update": "22.12.2026 13:21"
+    "last_update": "22.12.2026 20:09"
   },
   "LYDYE.IS_rally_candidate": 1,
   "LYDYE.IS": {
-    "last_price": 2059.0,
+    "last_price": 2021.0,
     "last_score": 1,
-    "last_update": "22.12.2026 13:21"
+    "last_update": "22.12.2026 20:09"
   },
   "MOGAN.IS_rally_candidate": 0,
   "MOGAN.IS": {
@@ -1542,24 +1542,24 @@
   },
   "NATEN.IS_rally_candidate": 1,
   "NATEN.IS": {
-    "last_price": 2.5,
-    "last_score": 2,
-    "last_update": "21.12.2026 21:59"
+    "last_price": 2.440000057220459,
+    "last_score": 4,
+    "last_update": "22.12.2026 20:09"
   },
   "PAMEL.IS_rally_candidate": 1,
   "SMRTG.IS_rally_candidate": 3,
   "SMRTG.IS": {
-    "last_price": 3.3299999237060547,
-    "last_score": 4,
-    "last_update": "22.12.2026 13:21"
+    "last_price": 3.2899999618530273,
+    "last_score": 5,
+    "last_update": "22.12.2026 20:09"
   },
-  "ZEDUR.IS_rally_candidate": 0,
+  "ZEDUR.IS_rally_candidate": 2,
   "ZEDUR.IS": {
     "last_price": 3.890000104904175,
     "last_score": 4,
     "last_update": "16.12.2026 01:50"
   },
-  "CVKMD.IS_rally_candidate": 1,
+  "CVKMD.IS_rally_candidate": 2,
   "CVKMD.IS": {
     "last_price": 10.470000267028809,
     "last_score": 4,
@@ -1571,55 +1571,55 @@
     "last_score": 3,
     "last_update": "21.12.2026 21:59"
   },
-  "RUZYE.IS_rally_candidate": 1,
+  "RUZYE.IS_rally_candidate": 2,
   "RUZYE.IS": {
-    "last_price": 5.0,
-    "last_score": 2,
-    "last_update": "22.12.2026 13:21"
+    "last_price": 5.230000019073486,
+    "last_score": 3,
+    "last_update": "22.12.2026 20:09"
   },
   "TRMET.IS_rally_candidate": 0,
   "TRMET.IS": {
-    "last_price": 96.30000305175781,
+    "last_price": 98.0,
     "last_score": 2,
-    "last_update": "22.12.2026 13:21"
+    "last_update": "22.12.2026 20:09"
   },
-  "TRENJ.IS_rally_candidate": 0,
+  "TRENJ.IS_rally_candidate": 1,
   "TRENJ.IS": {
-    "last_price": 66.6500015258789,
-    "last_score": 1,
-    "last_update": "22.12.2026 13:21"
+    "last_price": 68.05000305175781,
+    "last_score": 2,
+    "last_update": "22.12.2026 20:09"
   },
   "TRALT.IS_rally_candidate": 0,
   "TRALT.IS": {
-    "last_price": 33.119998931884766,
-    "last_score": 1,
-    "last_update": "21.12.2026 21:59"
+    "last_price": 32.36000061035156,
+    "last_score": 3,
+    "last_update": "22.12.2026 20:09"
   },
   "VSNMD.IS_rally_candidate": 1,
   "VSNMD.IS": {
-    "last_price": 16.639999389648438,
-    "last_score": 2,
-    "last_update": "22.12.2026 13:21"
+    "last_price": 16.65999984741211,
+    "last_score": 3,
+    "last_update": "22.12.2026 20:09"
   },
   "DGGYO.IS": {
-    "last_price": 20.399999618530273,
+    "last_price": 20.100000381469727,
     "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "IDGYO.IS": {
     "last_price": 2.4000000953674316,
     "last_score": 1,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "OYLUM.IS": {
-    "last_price": 5.889999866485596,
-    "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_price": 5.849999904632568,
+    "last_score": 3,
+    "last_update": "22.12.2026 20:08"
   },
   "QUAGR.IS": {
-    "last_price": 1.3300000429153442,
+    "last_price": 1.3200000524520874,
     "last_score": 1,
-    "last_update": "22.12.2026 13:21"
+    "last_update": "22.12.2026 20:08"
   },
   "MARTI.IS_confirmed_20 Gunluk Zirve": true,
   "KGYO.IS": {
@@ -1632,55 +1632,55 @@
   "DZGYO.IS_confirmed_20 Gunluk Zirve": true,
   "EKGYO.IS_confirmed_50 Gunluk Zirve": true,
   "ATAKP.IS": {
-    "last_price": 31.719999313354492,
+    "last_price": 31.559999465942383,
     "last_score": 3,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "ELITE.IS": {
-    "last_price": 16.09000015258789,
-    "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_price": 16.049999237060547,
+    "last_score": 3,
+    "last_update": "22.12.2026 20:08"
   },
   "ERSU.IS": {
-    "last_price": 12.819999694824219,
-    "last_score": 1,
-    "last_update": "22.12.2026 13:20"
+    "last_price": 12.550000190734863,
+    "last_score": 2,
+    "last_update": "22.12.2026 20:08"
   },
   "TUKAS.IS_confirmed_20 Gunluk Zirve": true,
   "ENERY.IS": {
-    "last_price": 16.219999313354492,
+    "last_price": 16.200000762939453,
     "last_score": 3,
-    "last_update": "22.12.2026 13:21"
+    "last_update": "22.12.2026 20:09"
   },
   "RUZYE.IS_confirmed_20 Gunluk Zirve": true,
   "AKFGY.IS_confirmed_20 Gunluk Zirve": true,
   "ATATP.IS": {
-    "last_price": 183.60000610351562,
+    "last_price": 187.89999389648438,
     "last_score": 2,
-    "last_update": "22.12.2026 13:19"
+    "last_update": "22.12.2026 20:07"
   },
   "TTKOM.IS_confirmed_20 Gunluk Zirve": true,
   "RYGYO.IS": {
-    "last_price": 41.58000183105469,
+    "last_price": 41.599998474121094,
     "last_score": 3,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "ZRGYO.IS_confirmed_20 Gunluk Zirve": true,
   "PATEK.IS_confirmed_20 Gunluk Zirve": true,
   "KONYA.IS_confirmed_20 Gunluk Zirve": true,
   "BOBET.IS": {
-    "last_price": 13.3100004196167,
+    "last_price": 13.350000381469727,
     "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "MARTI.IS_confirmed_100 Gunluk Zirve": true,
   "ENERY.IS_confirmed_50 Gunluk Zirve": true,
   "MRGYO.IS_confirmed_100 Gunluk Zirve": true,
   "ALKLC.IS_confirmed_20 Gunluk Zirve": true,
   "KRPLS.IS": {
-    "last_price": 11.84000015258789,
+    "last_price": 11.640000343322754,
     "last_score": 2,
-    "last_update": "22.12.2026 13:19"
+    "last_update": "22.12.2026 20:07"
   },
   "AKCNS.IS": {
     "last_price": 151.6999969482422,
@@ -1688,14 +1688,14 @@
     "last_update": "21.12.2026 21:59"
   },
   "KRGYO.IS": {
-    "last_price": 3.430000066757202,
-    "last_score": 3,
-    "last_update": "22.12.2026 13:20"
+    "last_price": 3.490000009536743,
+    "last_score": 4,
+    "last_update": "22.12.2026 20:08"
   },
   "PAMEL.IS": {
-    "last_price": 36.619998931884766,
+    "last_price": 36.220001220703125,
     "last_score": 2,
-    "last_update": "22.12.2026 13:21"
+    "last_update": "22.12.2026 20:09"
   },
   "TDGYO.IS_confirmed_20 Gunluk Zirve": true,
   "ZOREN.IS_confirmed_20 Gunluk Zirve": true,
@@ -1706,18 +1706,18 @@
     "last_update": "21.12.2026 14:00"
   },
   "KZGYO.IS": {
-    "last_price": 15.720000267028809,
+    "last_price": 15.739999771118164,
     "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "AHGAZ.IS_confirmed_20 Gunluk Zirve": true,
   "ETILR.IS_confirmed_50 Gunluk Zirve": true,
   "AAGYO.IS_rally_candidate": 6,
   "ETILR.IS_confirmed_20 Gunluk Zirve": true,
   "AAGYO.IS": {
-    "last_price": 7.53000020980835,
+    "last_price": 7.519999980926514,
     "last_score": 4,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "ODINE.IS": {
     "last_price": 52.900001525878906,
@@ -1726,9 +1726,9 @@
   },
   "ENPRA.IS_rally_candidate": 0,
   "ENPRA.IS": {
-    "last_price": 36.400001525878906,
+    "last_price": 35.81999969482422,
     "last_score": 1,
-    "last_update": "22.12.2026 13:19"
+    "last_update": "22.12.2026 20:07"
   },
   "BEGYO.IS_confirmed_20 Gunluk Zirve": true,
   "BEGYO.IS_confirmed_50 Gunluk Zirve": true,
@@ -1741,9 +1741,9 @@
     "opened": "23.10.2026 15:37"
   },
   "ALKLC.IS": {
-    "last_price": 25.200000762939453,
+    "last_price": 24.979999542236328,
     "last_score": 2,
-    "last_update": "22.12.2026 13:20"
+    "last_update": "22.12.2026 20:08"
   },
   "BTCIM.IS_active_setup": {
     "entry": 1.590000033378601,
@@ -2050,13 +2050,6 @@
     "setup_type": "DONUS",
     "opened": "18.12.2026 17:16"
   },
-  "ODAS.IS_active_setup": {
-    "entry": 3.4100000858306885,
-    "stop": 3.204285843031747,
-    "target": 4.711820017814636,
-    "setup_type": "DONUS",
-    "opened": "18.12.2026 17:16"
-  },
   "ZOREN.IS_active_setup": {
     "entry": 1.159999966621399,
     "stop": 1.0871428293841225,
@@ -2069,7 +2062,7 @@
     "broken_name": "20 Gunluk Zirve",
     "broken_level": 6.929999828338623,
     "entry": 7.119999885559082,
-    "highest": 7.489999771118164,
+    "highest": 7.599999904632568,
     "score": 4,
     "started": "21.12.2026 13:59",
     "previous_alert_high": 7.489999771118164
@@ -2086,13 +2079,6 @@
     "stop": 123.14285360063825,
     "target": 169.81428364345007,
     "setup_type": "MOMENTUM",
-    "opened": "21.12.2026 13:59"
-  },
-  "BESLR.IS_active_setup": {
-    "entry": 8.5,
-    "stop": 8.17535696710859,
-    "target": 10.129200078964233,
-    "setup_type": "DONUS",
     "opened": "21.12.2026 13:59"
   },
   "KTSKR.IS_active_setup": {
@@ -2129,5 +2115,33 @@
     "target": 16.985503606796264,
     "setup_type": "DONUS",
     "opened": "22.12.2026 13:20"
+  },
+  "KRGYO.IS_active_setup": {
+    "entry": 3.490000009536743,
+    "stop": 3.2933399243354797,
+    "target": 3.524999976158142,
+    "setup_type": "DONUS",
+    "opened": "22.12.2026 20:08"
+  },
+  "VANGD.IS_active_setup": {
+    "entry": 39.97999954223633,
+    "stop": 36.50857121603829,
+    "target": 53.64236015319824,
+    "setup_type": "DONUS",
+    "opened": "22.12.2026 20:08"
+  },
+  "MARBL.IS_active_setup": {
+    "entry": 7.230000019073486,
+    "stop": 6.8667856965746195,
+    "target": 8.617960021972657,
+    "setup_type": "DONUS",
+    "opened": "22.12.2026 20:08"
+  },
+  "SMRTG.IS_active_setup": {
+    "entry": 3.2899999618530273,
+    "stop": 2.99535710471017,
+    "target": 5.3143600721359245,
+    "setup_type": "DONUS",
+    "opened": "22.12.2026 20:09"
   }
 }
